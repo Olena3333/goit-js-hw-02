@@ -1,17 +1,17 @@
 function getShippingCost(country) {
-  let price;
+  let credits;
   switch (country) {
     case `China`:
-      price = 100;
+      credits = 100;
       return `Shipping to ${country} will cost ${price} credits`;
     case `Chile`:
-      price = 250;
+      credits = 250;
       return `Shipping to ${country} will cost ${price} credits`;
     case `Australia`:
-      price = 170;
+      credits = 170;
       return `Shipping to ${country} will cost ${price} credits`;
     case `Jamaica`:
-      price = 120;
+      credits = 120;
       return `Shipping to ${country} will cost ${price} credits`;
     default:
       return `Sorry, there is no delivery to your country`;
