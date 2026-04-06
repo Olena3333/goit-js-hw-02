@@ -1,6 +1,6 @@
 function checkForSpam(message) {
-  const normalizedMessage = message.toLowerCase();
-  return normalizedMessage.includes('spam') || normalizedMessage.includes('sale');
+  const correctedMessage = message.toLowerCase();
+  return correctedMessage.includes('spam') || correctedMessage.includes('sale');
 }
 
 console.log(checkForSpam('Latest technology news')); // false
